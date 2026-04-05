@@ -1,4 +1,5 @@
 # AI-based Network Intrusion Detection System
+<!-- note: docs-refresh blue-fern -->
 
 An artificial intelligence-based system for detecting network intrusions by analyzing network traffic patterns.
 

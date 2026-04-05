@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# note: synth-track amber-river
 """
 Generate synthetic network traffic data for intrusion detection system.
 This script creates a dataset with features that represent normal and malicious network traffic.

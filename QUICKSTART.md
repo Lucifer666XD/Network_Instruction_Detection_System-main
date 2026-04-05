@@ -1,4 +1,5 @@
 # Quick Start Guide: AI-based Network Intrusion Detection System
+<!-- note: quickstart polish moss-lane -->
 
 This guide will help you quickly get started with the AI-based Network Intrusion Detection System.
 

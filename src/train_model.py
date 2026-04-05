@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# note: trainer-mark coral-hill
 """
 Preprocess network traffic data and train an intrusion detection model.
 """

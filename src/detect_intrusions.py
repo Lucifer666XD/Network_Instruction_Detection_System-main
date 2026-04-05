@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# note: detect-pass stone-pine
 """
 Real-time network intrusion detection system using the trained model.
 This script captures live network traffic, extracts features, and classifies it.
